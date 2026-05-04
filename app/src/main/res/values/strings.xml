@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">COP2660FlightSearch</string>
+    <string name="search_flight">Enter the Departure Airport</string>
+    <string name="depart">DEPART</string>
+    <string name="destination">ARRIVE</string>
+    <string name="favorite_routes">Favorite Routes</string>
+    <string name="departure">testing resource value</string>
 </resources>

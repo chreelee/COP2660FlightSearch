@@ -5,14 +5,14 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import com.example.cop2660flightsearch.ui.HomeScreen
-import com.example.cop2660flightsearch.ui.theme.COP2660FlightSearchTheme
+import com.example.cop2660flightsearch.ui.theme.Cop2660FlightSearchTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            COP2660FlightSearchTheme {
+            Cop2660FlightSearchTheme {
                 HomeScreen()
             }
         }

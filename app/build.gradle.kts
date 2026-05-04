@@ -66,4 +66,6 @@ dependencies {
     // add implementation for preferences, do not use library as it won't compile
     implementation("androidx.datastore:datastore-preferences:1.2.1")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0")
+
+
 }
